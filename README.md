@@ -34,3 +34,4 @@ https://github.com/haichaoer/auto-seller/discussions
 
 ## 许可
 本仓库内容保留所有权利。
+免费版 Skill 可下载：skills/video-score-lite/SKILL.md，完整版社群内提供。
